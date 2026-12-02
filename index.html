@@ -78,7 +78,7 @@ const COL=['#4f7cff','#8b5cf6','#14b8a6','#f59e0b','#ec4899','#06b6d4','#84cc16'
 const S={pin:'',tx:[],budget:{},cats:{in:[],out:[]},tab:'home',per:'bulan',from:'',to:'',q:'',cat:'',hf:'',ht:'',bm:ym(new Date())};
 let CH=[],F={},buf='',mode='',tmp='',tt;
 const msg=e=>String((e&&e.message)||e).replace(/^Error:\s*/,'');
-https://script.google.com/macros/s/AKfycbwQrf6nzNCafMNfGzrrT8uSA7UHSMeQomkvs9Ir8B3s5JGG4AOzXQZdDwY9J_ghS6wC/exec; // ganti dengan URL Web app Apps Script (berakhiran /exec)
+https://script.google.com/macros/s/AKfycbwQrf6nzNCafMNfGzrrT8uSA7UHSMeQomkvs9Ir8B3s5JGG4AOzXQZdDwY9J_ghS6wC/exec'; // ganti dengan URL Web app Apps Script (berakhiran /exec)
 const call=(fn,...a)=>fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({fn:fn,args:a})}).then(r=>r.json()).then(j=>{if(!j.ok)throw new Error(j.error);return j.data});
 function toast(m,ok){const e=$('#toast');e.textContent=m;e.className=(ok?'ok':'er')+' s';clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('s'),2800)}
 const apply=r=>{S.tx=r.tx;S.budget=r.budget;S.cats=r.cats};
